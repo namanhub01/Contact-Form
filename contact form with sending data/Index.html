@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="contact-container">
+    <form action="https://api.web3forms.com/submit" method="POST" class="contact-left">
+      <div class="contact-form-title">
+        <h2>Get in touch</h2>
+        <hr>
+      </div>
+
+      <!-- Web3Forms Access Key -->
+      <input type="hidden" name="access_key" value="44c8f059-ebe2-4ea0-a71e-75057f7b0a28">
+
+      <!-- Input Fields -->
+      <input type="text" name="name" placeholder="Your name" class="contact-inputs" required>
+      <input type="email" name="email" placeholder="Your email" class="contact-inputs" required>
+      <textarea name="message" placeholder="Your message" class="contact-inputs" required></textarea>
+
+      <!-- Submit -->
+      <button type="submit">
+        Submit <img src="assets/arrow_icon.png" alt="">
+      </button>
+    </form>
+
+    <div class="contact-right">
+      <img src="assets/right_img.png" alt="">
+    </div>
+  </div>
+</body>
+
+</html>
